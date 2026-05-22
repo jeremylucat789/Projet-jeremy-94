@@ -1,0 +1,6 @@
+{
+  "name": "Passion Jeux Vidéo",
+  "description": "Un espace interactif célébrant l'univers du gaming : setup, streaming, retro et sessions compétitives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
